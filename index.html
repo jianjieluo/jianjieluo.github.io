@@ -34,10 +34,9 @@ I am currently an assistant professor (GDUT Young Hundred Talents Scholar) in <a
 <!-- Education & Experiences -->
 {% include timeline.html %}
 
-<h2 style="clear: both;" id="publications">Selected Publications <a href="https://scholar.google.com/citations?user=PMgCjQcAAAAJ" style="font-size: 0.85em; font-weight: normal;">[Google Scholar]</a></h2>
-(<span class=\"corr-author-badge\">✉</span> refers to Corresponding Author)
-<!-- <h3>2026</h3> -->
-{% for publication in site.data.publications.year2026 %}
+<h2 style="clear: both;" id="publications">Selected Publications <a href="{{ base_path }}/publications/" style="font-size: 0.85em; font-weight: normal;">[Full List]</a></h2>
+{% assign selected_publications = site.data.publications.items | where: "selected", true %}
+{% for publication in selected_publications %}
   {% include publication-single.html %}
 {% endfor %}
 <div style="clear: both;"></div>

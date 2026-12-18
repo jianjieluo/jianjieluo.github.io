@@ -1,0 +1,50 @@
+---
+layout: single
+title: "Publications"
+excerpt: "Complete list of publications by Jianjie Luo."
+permalink: /publications/
+author_profile: true
+---
+
+<style>
+  .publication-year {
+    margin-bottom: 2em;
+  }
+  .publication-list__item {
+    margin-bottom: 1.5em;
+    padding-bottom: 1.5em;
+    border-bottom: 1px solid #e2e2e2;
+  }
+  .publication-list__item:last-child {
+    margin-bottom: 0;
+    padding-bottom: 0;
+    border-bottom: none;
+  }
+  .page__content .publication-list__title {
+    margin: 0 0 0.6em;
+    padding: 0;
+    border-bottom: none;
+    font-size: 1.05em;
+    line-height: 1.4;
+  }
+  .page__content .publication-list__authors,
+  .page__content .publication-list__venue {
+    margin: 0 0 0.5em;
+  }
+  .page__content .publication-list__venue {
+    color: #494e52;
+  }
+  .page__content .publication-list__links {
+    margin: 0.75em 0 0;
+  }
+</style>
+
+{% assign publications_by_year = site.data.publications.items | group_by: "year" | sort: "name" | reverse %}
+{% for year_group in publications_by_year %}
+<section class="publication-year" id="{{ year_group.name }}">
+  <h2>{{ year_group.name }}</h2>
+  {% for publication in year_group.items %}
+    {% include publication-list.html %}
+  {% endfor %}
+</section>
+{% endfor %}
