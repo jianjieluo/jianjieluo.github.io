@@ -5,7 +5,7 @@ items:
     year: 2026
     selected: false
     authors: "Wei Wang, Yang Li, Zhuopan Yang, **Jianjie Luo**, Lap-Kei Lee, Fu Lee Wang, Zhenguo Yang, Haoran Xie"
-    venue: "In *Web Intelligence*, 2026."
+    venue: "Web Intelligence, 2026."
     links:
       - "[PDF](https://journals.sagepub.com/doi/pdf/10.1177/24056456261515909){: .btn .btn--info}"
 
@@ -13,7 +13,7 @@ items:
     year: 2026
     selected: false
     authors: "Yiming Zhong, Haoming Shen, **Jianjie Luo**, Jiajie Lin, Yi Yu, Zhenguo Yang"
-    venue: "In *ACCV*, 2026."
+    venue: "Asian Conference on Computer Vision (**ACCV**), 2026."
     links:
       - "[PDF](https://openaccess.thecvf.com/content/ACCV2026/papers/Zhong_MotionID_Motion-Aware_Identity_Anchoring_for_Identity-Preserving_Video_Generation_ACCV_2026_paper.pdf){: .btn .btn--info}"
 
@@ -21,7 +21,7 @@ items:
     year: 2026
     selected: false
     authors: "Yupeng Xiao, Yankai Wu, **Jianjie Luo**, Jiajie Lin, Yi Yu, Zhenguo Yang"
-    venue: "In *ACCV*, 2026."
+    venue: "Asian Conference on Computer Vision (**ACCV**), 2026."
     teaser: RGMV.jpg
     links:
       - "[PDF](https://openaccess.thecvf.com/content/ACCV2026/papers/Xiao_Self-Consistency_Geometry_Injection_for_Multi-view_Consistent_Image_Generation_ACCV_2026_paper.pdf){: .btn .btn--info}"
@@ -31,7 +31,7 @@ items:
     year: 2026
     selected: true
     authors: "**Jianjie Luo**, Yiming Zhong, Haoming Shen, Yupeng Xiao, Zhenguo Yang"
-    venue: "In *ACM Multimedia*, 2026."
+    venue: "Proceedings of the ACM International Conference on Multimedia (**ACM MM**), 2026."
     teaser: KeyID.jpg
     links:
       - "[PDF](https://dl.acm.org/doi/epdf/10.1145/3767308.3837690){: .btn .btn--info}"
@@ -41,17 +41,25 @@ items:
     year: 2026
     selected: false
     authors: "Qiyou Liu, Yong Zhang, **Jianjie Luo**, Zhenguo Yang, Yi Yu"
-    venue: "In *ICME*, 2026."
+    venue: "IEEE International Conference on Multimedia and Expo (**ICME**), 2026."
     teaser: ScoRe.jpg
     links:
       - "[PDF](https://arxiv.org/pdf/2608.21431){: .btn .btn--info}"
       - "[Code](https://github.com/WISLab-GDUT/SCoRe){: .btn .btn--inverse}"
 
+  - title: "FANB-Net: Frequency-Awared Attention and Noise-Injected Boosting for AI-Generated Image Detection"
+    year: 2026
+    selected: false
+    authors: "Jiacai Guo, Zili Xu, **Jianjie Luo**, Lap-Kei Lee, Fu Lee Wang, Zhenguo Yang"
+    venue: "International Conference on Multimedia Modeling (**MMM**), 2026."
+    links:
+      - "[PDF](https://link.springer.com/content/pdf/10.1007/978-981-95-6960-1_26){: .btn .btn--info}"
+
   - title: "Improving Identity Preservation in Video Generation with Multi-Branch Models"
     year: 2025
     selected: false
     authors: "Jiahao Xu, **Jianjie Luo**, Zhenguo Yang"
-    venue: "In *ACM Multimedia*, 2025."
+    venue: "Proceedings of the ACM International Conference on Multimedia (**ACM MM**), 2025."
     teaser: IPVG-challenge2025.jpg
     links:
       - "[PDF](https://dl.acm.org/doi/10.1145/3746027.3761990){: .btn .btn--info}"
@@ -60,7 +68,7 @@ items:
     year: 2025
     selected: false
     authors: "Zili Xu, **Jianjie Luo**, Fuqiang Yu, Zhenguo Yang"
-    venue: "In *ECAI*, 2025."
+    venue: "European Conference on Artificial Intelligence (**ECAI**), 2025."
     teaser: Deepfake-MFDL.jpg
     links:
       - "[PDF](https://ebooks.iospress.nl/volumearticle/75984?_gl=1*19ytcy1*_up*MQ..*_ga*NDA3NjM1MTY5LjE3NjE3OTQ1NDQ.*_ga_6N3Q0141SM*czE3NjE3OTQ1NDMkbzEkZzEkdDE3NjE3OTQ2NTAkajYwJGwwJGgw){: .btn .btn--info}"
@@ -70,7 +78,7 @@ items:
     year: 2025
     selected: true
     authors: "**Jianjie Luo**, Yehao Li, Yingwei Pan, Ting Yao, Jianlin Feng, Hongyang Chao, Tao Mei"
-    venue: "In *IEEE Transactions on Circuits and Systems for Video Technology*, 2025."
+    venue: "IEEE Transactions on Circuits and Systems for Video Technology (**TCSVT**), 2025."
     teaser: NOTC.jpg
     links:
       - "[PDF](https://ieeexplore.ieee.org/document/10659916){: .btn .btn--info}"
@@ -79,7 +87,7 @@ items:
     year: 2024
     selected: true
     authors: "**Jianjie Luo**, Jingwen Chen, Yehao Li, Yingwei Pan, Jianlin Feng, Hongyang Chao, Ting Yao"
-    venue: "In *ECCV*, 2024."
+    venue: "European Conference on Computer Vision (**ECCV**), 2024."
     teaser: PCM-Net.jpg
     links:
       - "[PDF](https://arxiv.org/pdf/2501.00437){: .btn .btn--info}"
@@ -90,7 +98,7 @@ items:
     year: 2023
     selected: true
     authors: "**Jianjie Luo**, Yehao Li, Yingwei Pan, Ting Yao, Jianlin Feng, Hongyang Chao, Tao Mei"
-    venue: "In *CVPR*, 2023."
+    venue: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (**CVPR**), 2023."
     teaser: SCD-Net.jpg
     links:
       - "[PDF](https://arxiv.org/pdf/2212.03099.pdf){: .btn .btn--info}"
@@ -100,7 +108,7 @@ items:
     year: 2023
     selected: false
     authors: "Jingwen Chen, **Jianjie Luo**, Yingwei Pan, Yehao Li, Ting Yao, Hongyang Chao, Tao Mei"
-    venue: "In *ACM Transactions on Multimedia Computing, Communications, and Applications*, 2023."
+    venue: "ACM Transactions on Multimedia Computing, Communications, and Applications (**TOMM**), 2023."
     teaser: DNA.png
     links:
       - "[PDF](https://dl.acm.org/doi/pdf/10.1145/3526024){: .btn .btn--info}"
@@ -109,7 +117,7 @@ items:
     year: 2022
     selected: false
     authors: "Yingwei Pan, Yehao Li, **Jianjie Luo**, Jun Xu, Ting Yao, Tao Mei"
-    venue: "In *ACM Multimedia*, 2022."
+    venue: "Proceedings of the ACM International Conference on Multimedia (**ACM MM**), 2022."
     teaser: auto_captions_on_gif_dataset.png
     links:
       - "[PDF](https://dl.acm.org/doi/abs/10.1145/3503161.3551581){: .btn .btn--info}"
@@ -118,7 +126,7 @@ items:
     year: 2021
     selected: true
     authors: "**Jianjie Luo**, Yehao Li, Yingwei Pan, Ting Yao, Hongyang Chao, Tao Mei"
-    venue: "In *ACM Multimedia*, 2021."
+    venue: "Proceedings of the ACM International Conference on Multimedia (**ACM MM**), 2021."
     teaser: coco_bert.jpg
     links:
       - "[PDF](https://arxiv.org/pdf/2112.07515.pdf){: .btn .btn--info}"
