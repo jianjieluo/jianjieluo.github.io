@@ -1,6 +1,22 @@
 # Publications on home page and the complete publications page.
 # Set selected: true to feature a publication on the home page.
 items:
+  - title: "PSM-SQL: Progressive Schema Linking with Multi-Granularity Semantics for Text-to-SQL"
+    year: 2026
+    selected: false
+    authors: "Wei Wang, Yang Li, Zhuopan Yang, **Jianjie Luo**, Lap-Kei Lee, Fu Lee Wang, Zhenguo Yang, Haoran Xie"
+    venue: "In *Web Intelligence*, 2026."
+    links:
+      - "[PDF](https://journals.sagepub.com/doi/pdf/10.1177/24056456261515909){: .btn .btn--info}"
+
+  - title: "MotionID: Motion-Aware Identity Anchoring for Identity-Preserving Video Generation"
+    year: 2026
+    selected: false
+    authors: "Yiming Zhong, Haoming Shen, **Jianjie Luo**, Jiajie Lin, Yi Yu, Zhenguo Yang"
+    venue: "In *ACCV*, 2026."
+    links:
+      - "[PDF](https://openaccess.thecvf.com/content/ACCV2026/papers/Zhong_MotionID_Motion-Aware_Identity_Anchoring_for_Identity-Preserving_Video_Generation_ACCV_2026_paper.pdf){: .btn .btn--info}"
+
   - title: "Self-Consistency Geometry Injection for Multi-view Consistent Image Generation"
     year: 2026
     selected: false
@@ -8,7 +24,7 @@ items:
     venue: "In *ACCV*, 2026."
     teaser: RGMV.jpg
     links:
-      - "[PDF](https://arxiv.org/pdf/2610.38518){: .btn .btn--info}"
+      - "[PDF](https://openaccess.thecvf.com/content/ACCV2026/papers/Xiao_Self-Consistency_Geometry_Injection_for_Multi-view_Consistent_Image_Generation_ACCV_2026_paper.pdf){: .btn .btn--info}"
       - "[Code](https://github.com/WISLab-GDUT/RGMV){: .btn .btn--inverse}"
 
   - title: "KeyID: Decoupled Drafting and Keyframe Editing for Identity-Preserving Video Generation"
@@ -97,7 +113,6 @@ items:
     teaser: auto_captions_on_gif_dataset.png
     links:
       - "[PDF](https://dl.acm.org/doi/abs/10.1145/3503161.3551581){: .btn .btn--info}"
-      - "[Website](http://www.auto-video-captions.top/2022/dataset){: .btn .btn--success}"
 
   - title: "CoCo-BERT: Improving Video-Language Pre-training with Contrastive Cross-modal Matching and Denoising"
     year: 2021

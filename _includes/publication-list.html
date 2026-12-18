@@ -1,18 +1,16 @@
-<article class="publication-list__item" itemscope itemtype="http://schema.org/CreativeWork">
-  <h3 class="publication-list__title" itemprop="headline">
-    {{ publication.title | markdownify | remove: '<p>' | remove: '</p>' }}
-  </h3>
-  <p class="publication-list__authors">
-    {{ publication.authors | markdownify | remove: '<p>' | remove: '</p>' }}
-  </p>
-  <p class="publication-list__venue">
-    {{ publication.venue | markdownify | remove: '<p>' | remove: '</p>' }}
-  </p>
-  {% for link in publication.links %}
-    {% if link contains '[PDF]' %}
-      <p class="publication-list__links">
+<li class="publication-list__item" itemscope itemtype="http://schema.org/CreativeWork">
+  <div class="publication-list__title">
+    <strong itemprop="headline">{{ publication.title | markdownify | remove: '<p>' | remove: '</p>' }}</strong>
+    {% for link in publication.links %}
+      {% if link contains '[PDF]' %}
         {{ link | markdownify | remove: '<p>' | remove: '</p>' }}
-      </p>
-    {% endif %}
-  {% endfor %}
-</article>
+      {% endif %}
+    {% endfor %}
+  </div>
+  <div class="publication-list__authors">
+    {{ publication.authors | markdownify | remove: '<p>' | remove: '</p>' }}
+  </div>
+  <div class="publication-list__venue">
+    {{ publication.venue | markdownify | remove: '<p>' | remove: '</p>' }}
+  </div>
+</li>
