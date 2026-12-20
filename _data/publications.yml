@@ -1,14 +1,6 @@
 # Publications on home page and the complete publications page.
 # Set selected: true to feature a publication on the home page.
 items:
-  - title: "PSM-SQL: Progressive Schema Linking with Multi-Granularity Semantics for Text-to-SQL"
-    year: 2026
-    selected: false
-    authors: "Wei Wang, Yang Li, Zhuopan Yang, **Jianjie Luo**, Lap-Kei Lee, Fu Lee Wang, Zhenguo Yang, Haoran Xie"
-    venue: "Web Intelligence, 2026."
-    links:
-      - "[PDF](https://journals.sagepub.com/doi/pdf/10.1177/24056456261515909){: .btn .btn--info}"
-
   - title: "MotionID: Motion-Aware Identity Anchoring for Identity-Preserving Video Generation"
     year: 2026
     selected: false
